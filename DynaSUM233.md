@@ -1,0 +1,1 @@
+DynaSUM is a digital transformation and IT company in the USA, helping businesses modernize with Microsoft Dynamics 365, Power Platform, Azure, AI, automation, managed services, and accounting outsourcing. [DynaSUM ](https://dynasum.com/)delivers practical solutions for finance, operations, sales, and service.
